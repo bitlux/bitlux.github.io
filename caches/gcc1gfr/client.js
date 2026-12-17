@@ -89,6 +89,7 @@ document.body.addEventListener("pointerup", (event) => {
     }
 });
 
+window.oncontextmenu = null;
 log("OPENING");
 websocket = new WebSocket(wsUri);
 initializeWebSocketListeners(websocket);
