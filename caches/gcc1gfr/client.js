@@ -58,7 +58,7 @@ window.addEventListener("pagehide", () => {
 });
 
 document.body.addEventListener("pointerdown", (event) => {
-    if (!event.target.classList.contains("bot")) {
+    if (event.target.tagName !== "SPAN") {
         return;
     }
     statusElement.innerText = "";
@@ -67,7 +67,7 @@ document.body.addEventListener("pointerdown", (event) => {
 });
 
 document.body.addEventListener("pointerup", (event) => {
-    if (!event.target.classList.contains("bot")) {
+    if (event.target.tagName !== "SPAN") {
         return;
     }
 
