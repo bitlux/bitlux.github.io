@@ -2,17 +2,22 @@ body {
     background: #def;
     font-family: Arial, Helvetica, sans-serif;
     margin: 0;
-    height: 100vh;
+    height: 100dvh;
+
+    user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
 }
 
 div {
-    margin: 7vh;
+    margin: 5dvh;
     text-align: center;
 }
 
 .header {
-    font-weight: bold;
-    font-size: 1.5rem;
+    padding-top: 10dvh;
+    ffont-weight: bold;
+    font-size: 2rem;
 }
 
 /* mobile */
@@ -31,11 +36,7 @@ div {
 
 .robots {
     font-size: 3rem;
-}
-
-#status {
-    font-size: 2rem;
-    color: #dd0000;
+    letter-spacing: -0.1em;
 }
 
 span {
@@ -57,7 +58,12 @@ span {
 #M,
 #N,
 #O {
-    width: 50px;
+    width: 3.3rem;
+}
+
+#status {
+    font-size: 2rem;
+    color: #dd0000;
 }
 
 pre {
