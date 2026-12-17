@@ -1,4 +1,4 @@
-const wsUri = "ws://localhost:8080/bots";
+const wsUri = "wss://gcc1gfr-243466819956.us-west1.run.app/bots";
 let websocket = null;
 let currentElement = null;
 let downTime = null;
