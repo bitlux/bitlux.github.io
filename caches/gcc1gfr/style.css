@@ -1,0 +1,67 @@
+body {
+    background: #def;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    height: 100vh;
+}
+
+div {
+    margin: 7vh;
+    text-align: center;
+}
+
+.header {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* mobile */
+@media (hover: none) and (pointer: coarse) {
+    .header::before {
+        content: "Press ";
+    }
+}
+
+/* desktop */
+@media (hover: hover) or (pointer: fine) {
+    .header::before {
+        content: "Click ";
+    }
+}
+
+.robots {
+    font-size: 3rem;
+}
+
+#status {
+    font-size: 2rem;
+    color: #dd0000;
+}
+
+span {
+    display: inline-block;
+}
+
+#A,
+#B,
+#C,
+#D,
+#E,
+#F,
+#G,
+#H,
+#I,
+#J,
+#K,
+#L,
+#M,
+#N,
+#O {
+    width: 50px;
+}
+
+pre {
+    width: 80vw;
+    margin: 10vh auto;
+    font-size: 1rem;
+}
