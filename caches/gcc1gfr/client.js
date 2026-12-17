@@ -48,6 +48,15 @@ window.addEventListener("pageshow", (event) => {
     }
 });
 
+// Close the websocket when the user leaves.
+window.addEventListener("pagehide", () => {
+    if (websocket) {
+        log("CLOSING");
+        websocket.close();
+        websocket = null;
+    }
+});
+
 document.body.addEventListener("pointerdown", (event) => {
     if (!event.target.classList.contains("bot")) {
         return;
@@ -83,13 +92,3 @@ document.body.addEventListener("pointerup", (event) => {
 log("OPENING");
 websocket = new WebSocket(wsUri);
 initializeWebSocketListeners(websocket);
-
-// Close the websocket when the user leaves.
-window.addEventListener("pagehide", () => {
-    if (websocket) {
-        log("CLOSING");
-        websocket.close();
-        websocket = null;
-        window.clearInterval(pingInterval);
-    }
-});
