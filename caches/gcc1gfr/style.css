@@ -10,13 +10,12 @@ body {
 }
 
 div {
-    margin: 5dvh;
+    margin: 5dvh 0;
     text-align: center;
 }
 
 .header {
-    padding-top: 10dvh;
-    ffont-weight: bold;
+    padding-top: 5dvh;
     font-size: 2rem;
 }
 
